@@ -1,0 +1,9 @@
+# Projenin kullandığı kütüphaneler ve test edilen sürümleri
+# (Python 3.14.3, Windows 11 x64 üzerinde test edildi.
+#  tkinter Python ile birlikte gelir, ayrıca kurulmaz.)
+opencv-python==5.0.0.93
+numpy==2.5.2
+matplotlib==3.11.2
+
+# Sadece EXE oluşturmak için gerekli:
+pyinstaller==6.22.3

@@ -1,0 +1,17 @@
+Third-party material in this repository
+=======================================
+
+The MIT licence in LICENSE covers the code and documentation written for this
+project. It does NOT cover the video material described below.
+
+
+Broadcast video clips
+---------------------
+Path:      gercek_video/*.mp4, and frames of these clips in testler/gercek_*/
+Source:    "Oregon vs. Washington St | FOX COLLEGE FOOTBALL HIGHLIGHTS", FOX Sports
+           https://commons.wikimedia.org/wiki/File:Oregon_vs._Washington_St_-_FOX_COLLEGE_FOOTBALL_HIGHLIGHTS.webm
+Licence:   Creative Commons Attribution 3.0 (CC BY 3.0)
+           https://creativecommons.org/licenses/by/3.0/
+Changes:   cut to two short clips, downscaled to 640x360, frame rate halved,
+           re-encoded, audio removed; one test adds artificial shake.
+           Details: gercek_video/KAYNAK.md
